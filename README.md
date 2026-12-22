@@ -1,13 +1,30 @@
-# Assignment-2-User-Stories
-Assignment-2-User-Stories
-As a Student, I want to search books, so that I can find study material easily.
+## Step 3: Write 6 User Stories
 
-As a Student, I want to issue a book, so that I can borrow it.
+1. As a Student, I want to search books, so that I can find study material easily.
 
-As a Librarian, I want to add books, so that students can access them.
+2. As a Student, I want to issue a book, so that I can borrow it.
 
-As a Librarian, I want to update book status, so that availability is accurate.
+3. As a Librarian, I want to add books, so that students can access them.
 
-As an Admin, I want to manage users, so that access is controlled.
+4. As a Librarian, I want to update book status, so that availability is accurate.
 
-As an Admin, I want reports, so that usage can be monitored.
+5. As an Admin, I want to manage users, so that access is controlled.
+
+6. As an Admin, I want reports, so that usage can be monitored.
+
+## Step 4: Acceptance Criteria
+
+### Story 1: Search Books
+- Given the student is logged in.
+- When the student searches for a book.
+- Then matching books should be displayed.
+
+### Story 2: Issue a Book
+- Given the student is logged in and the book is available.
+- When the student requests to issue a book.
+- Then the book should be issued successfully.
+
+### Story 3: Add Books
+- Given the librarian is logged in.
+- When the librarian enters book details.
+- Then the new book should be added to the library database.
