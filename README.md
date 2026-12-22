@@ -28,3 +28,21 @@
 - Given the librarian is logged in.
 - When the librarian enters book details.
 - Then the new book should be added to the library database.
+
+Step 5: Definition of Ready (DoR) & Definition of Done (DoD)
+A) Definition of Ready (DoR)
+
+A user story is ready to start when:
+1. User story is clearly written.
+2. Requirements are properly understood.
+3. Acceptance criteria are defined.
+4. Required resources are available.
+5. Task is assigned to a team member.
+B) Definition of Done (DoD)
+
+A user story is completed when:
+1. Coding is completed.
+2. Functionality works properly.
+3. Testing is completed.
+4. All errors and bugs are fixed.
+5. Final result is reviewed and approved.
